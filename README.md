@@ -1,6 +1,8 @@
 # Physalia_population_genomics_2023
 
-This repository contains the relevant code for the analysis in an upcoming manuscript on bluebottle (_Physalia_) diversity.
+This repository contains the relevant code for the analysis in the following paper on bluebottle (_Physalia_) diversity:
+
+> Church SH, Abedon RB, Ahuja N, Anthony CJ, Destanović D, Ramirez DA, Rojas LM, Albinsson ME, Álvarez Trasobares I, Bergemann RE, Bogdanovic O, Burdick DR, Cunha TJ, Damian-Serrano A, D'Elía G, Dion KB, Doyle TK, Gonçalves JM, Gonzalez Rajal A, Haddock SHD, Helm RR, Le Gouvello D, Lewis ZR, Magalhães BIMM, Mańko MK, Mayorga-Adame CG, de Mendoza A, Moura CJ, Munro C, Nel R, Oguchi K, Perelman JN, Prieto L, Pitt KA, Roughan M, Schaeffer A, Schmidt AL, Sellanes J, Wilson NG, Yamamoto G, Lazo-Wasem EA, Simon C, Decker MB, Coughlan JM, Dunn CW (2025). Population genomics of a sailing siphonophore reveals genetic structure in the open ocean. _Current Biology_ 35(15): 3556-3569.e6. <https://doi.org/10.1016/j.cub.2025.05.066>
 
 ## data
 
